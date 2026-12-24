@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: 200098097948.dkr.ecr.us-east-1.amazonaws.com/backend:latest
+          image: 200098097948.dkr.ecr.us-east-1.amazonaws.com/backend:v2
           imagePullPolicy: Always
           ports:
             - name: http
