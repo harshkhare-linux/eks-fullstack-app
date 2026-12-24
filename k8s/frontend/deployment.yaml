@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: 200098097948.dkr.ecr.us-east-1.amazonaws.com/frontend:v2
+          image: 200098097948.dkr.ecr.us-east-1.amazonaws.com/frontend:v3
           imagePullPolicy: Always
           ports:
             - name: http
