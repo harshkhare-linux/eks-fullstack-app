@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: YOUR_ECR_FRONTEND_IMAGE
+          image: 200098097948.dkr.ecr.us-east-1.amazonaws.com/frontend:latest
           imagePullPolicy: Always
           ports:
             - name: http
