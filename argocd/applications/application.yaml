@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://github.com/harshkhare-linux/eks-fullstack-app.git
     targetRevision: main
-    path: k8s
+    path: k8s/app-1
     directory:
       recurse: true
 
