@@ -4,7 +4,6 @@ metadata:
   name: backend
   namespace: devops-app-2
 spec:
-  replicas: 1
   # HPA owns replica count; intentionally omit spec.replicas.
   selector:
     matchLabels:
