@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/harshkhare-linux/application2.git
     targetRevision: main
-    path: k8s/app-2
+    path: k8s
   destination:
     server: https://kubernetes.default.svc
     namespace: devops-app-2
