@@ -1,28 +1,20 @@
-
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: eks-fullstack-app
+  name: app-1
   namespace: argocd
 spec:
   project: default
-
   source:
-    repoURL: https://github.com/harshkhare-linux/eks-fullstack-app.git
+    repoURL: https://github.com/harshkhare-linux/application2.git
     targetRevision: main
-    path: k8s
-    directory:
-      recurse: true
-
+    path: 
   destination:
     server: https://kubernetes.default.svc
-    namespace: devops-app
-
+    namespace: devops-app-2
   syncPolicy:
     automated:
       prune: true
       selfHeal: true
-
     syncOptions:
       - CreateNamespace=true
-      - PruneLast=true
